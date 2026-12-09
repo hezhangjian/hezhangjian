@@ -4,7 +4,7 @@
 
 I'm an experienced software engineer focused on coding, software engineering, and system design.
 
-I maintain and contribute to open-source projects, including Apache BookKeeper, Apache Pulsar, openGemini, and ApolloConfig. I also build software projects, libraries, and tools, and write about software, systems, and technology.
+I maintain and contribute to open-source projects, including Apache BookKeeper, Apache Pulsar, Apollo, json-smart, and openGemini. I also build software projects, libraries, and tools, and write about software, systems, and technology.
 
 Currently, I work on intelligent data decision platforms at Huawei Cloud.
 
@@ -14,36 +14,38 @@ Currently, I work on intelligent data decision platforms at Huawei Cloud.
 - 🐦 X: [hezhangjian](https://x.com/hezhangjian)
 - 💬 WeChat: hezhangjian97 ([QR Code](img/wechat-qr-code.jpeg))
 
-## Open Source Contributions
+## Community Projects
 
-- [@apache](https://github.com/apache) [Bookkeeper](https://github.com/apache/bookkeeper) and [ServiceComb](https://github.com/apache/servicecomb-java-chassis) PMC member & Committer
-- [@apache](https://github.com/apache) [Pulsar](https://github.com/apache/pulsar) Committer
-- [@cncf](https://github.com/cncf) [@openGemini](https://github.com/openGemini) Maintainer
-- [@apolloconfig](https://github.com/apolloconfig) PMC member & Committer
+- [Apache BookKeeper](https://github.com/apache/bookkeeper) *(PMC Member & Committer)* — A scalable, fault-tolerant, and low-latency storage service optimized for append-only workloads.
+- [Apache Pulsar](https://github.com/apache/pulsar) *(Committer)* — A cloud-native, distributed messaging and streaming platform.
+- [Apache ServiceComb](https://github.com/apache/servicecomb-java-chassis) *(PMC Member & Committer)* — A Java microservice framework with service discovery, routing, and governance capabilities.
+- [Apollo](https://github.com/apolloconfig/apollo) *(PMC Member & Committer)* — A distributed configuration management system for microservices.
+- [json-smart](https://github.com/netplex/json-smart-v2) *(Maintainer)* — A high-performance JSON processor library widely used across the Java ecosystem.
+- [openGemini](https://github.com/openGemini/openGemini) *(Maintainer)* — A CNCF cloud-native distributed time-series database and its multi-language client SDKs.
 
-## Selected Projects
+## Personal Projects
 
-### Applications
+### Application
 
-- [ChuQin](https://github.com/hezhangjian/ChuQin) — A local-first desktop workspace for organizing personal files and working with AI agents.
+- [ChuQin](https://github.com/hezhangjian/ChuQin) — A local-first personal assistant that works with your existing files and folders to help you organize information and carry out tasks.
 
-### Platforms
+### Platform
 
-- [Ontology](https://github.com/hezhangjian/Ontology) — A data and AI platform.
+- [Ontology](https://github.com/hezhangjian/Ontology) — An open data and AI platform connecting data, decisions, and operations with business context for applications and AI agents.
 
-### Libraries
+### Library
 
-- [http-facade](https://github.com/openfacade/http-facade) — A unified Java API for HTTP clients and servers, allowing applications to switch underlying implementations without changing their code.
-- [spring-cloud-go](https://github.com/libgox/spring-cloud-go) — A Go library for ZooKeeper-based service discovery and HTTP calls with client-side load balancing.
-- [flyway](https://github.com/libgox/flyway) — A Go library for versioned SQL database migrations across MySQL, PostgreSQL, and SQLite.
-- [buffer](https://github.com/libgox/buffer) — A Go byte buffer for binary protocol encoding and decoding, with endian-aware primitives and length-prefixed strings.
+- [buffer](https://github.com/libgox/buffer) — A Go byte buffer for binary protocol encoding and decoding with byte-order handling and length-prefixed strings.
+- [flyway](https://github.com/libgox/flyway) — A Go database migration library for versioning SQL migrations across MySQL, PostgreSQL, and SQLite.
+- [http-facade](https://github.com/openfacade/http-facade) — A unified Java API for HTTP clients and servers with interchangeable implementations.
+- [spring-cloud-go](https://github.com/libgox/spring-cloud-go) — A ZooKeeper-based service discovery library for Go with client-side load-balanced HTTP calls.
 
-### Developer Tools
+### Developer Tool
 
-- [linelint](https://github.com/hezhangjian/linelint) — A line-based linter and formatter for enforcing newline-at-EOF and trailing whitespace rules.
-- [latest-release-action](https://github.com/hezhangjian/latest-release-action) — A GitHub Action for creating releases, uploading artifacts, and maintaining a latest tag.
-- [go-mod-check-action](https://github.com/hezhangjian/go-mod-check-action) — A GitHub Action for keeping `go.mod` and `go.sum` consistent and controlling indirect dependency updates.
-- [host-available-check-action](https://github.com/hezhangjian/host-available-check-action) — A GitHub Action for checking whether a host is available.
+- [go-mod-check-action](https://github.com/hezhangjian/go-mod-check-action) — A GitHub Action that checks consistency between `go.mod` and `go.sum` and controls indirect dependency updates.
+- [host-available-check-action](https://github.com/hezhangjian/host-available-check-action) — A GitHub Action that checks whether target hosts are available.
+- [latest-release-action](https://github.com/hezhangjian/latest-release-action) — A GitHub Action that creates releases, uploads build artifacts, and maintains the `latest` tag.
+- [linelint](https://github.com/hezhangjian/linelint) — A line-oriented file linter and formatter that normalizes final newlines and removes trailing whitespace.
 
 [View all projects →](https://hezhangjian.com/projects)
 
