@@ -51,6 +51,7 @@ Currently, I work on intelligent data decision platforms at Huawei Cloud.
 
 ## Selected Posts
 
+- [四年工程一年效能，如何把“水平工作”做好？](https://hezhangjian.com/blog/how-to-do-horizontal-work-well/)
 - [本体系统如何组织数据，为Agent提供上下文](https://hezhangjian.com/blog/ontology-data-organization-agent-context/)
 - [代码迷雾：我们正在进入一个不再完全理解代码的时代](https://hezhangjian.com/blog/code-fog/)
 - [AI辅助研发，为什么越来越难证明提效？](https://hezhangjian.com/blog/ai-efficiency-measurement/)
